@@ -1,21 +1,21 @@
 {
   "market": "JEPX",
-  "data_points": 292128,
-  "latest_price": 24.67,
+  "data_points": 292176,
+  "latest_price": 26.77,
   "today": {
-    "avg": 26.11,
-    "min": 12.77,
-    "max": 35.99,
-    "std": 5.09
+    "avg": 23.47,
+    "min": 8.0,
+    "max": 36.31,
+    "std": 8.7
   },
   "yesterday": {
-    "avg": 33.57,
-    "min": 10.43,
-    "max": 46.53
+    "avg": 26.11,
+    "min": 12.77,
+    "max": 35.99
   },
   "week": {
-    "avg": 32.81,
-    "volatility": 9.1,
+    "avg": 32.16,
+    "volatility": 9.31,
     "trend": "falling"
   }
 }
