@@ -4,30 +4,30 @@
     "aggressive": {
       "alpha": 0.0,
       "start_hours_from_now": 11.0,
-      "predicted_cost_jpy": 573.9,
-      "cvar_cost_jpy": 630.2,
-      "savings_pct": 15.7
+      "predicted_cost_jpy": 477.3,
+      "cvar_cost_jpy": 520.6,
+      "savings_pct": 29.6
     },
     "balanced": {
       "alpha": 0.3,
       "start_hours_from_now": 11.0,
-      "predicted_cost_jpy": 573.9,
-      "cvar_cost_jpy": 630.2,
-      "savings_pct": 15.7
+      "predicted_cost_jpy": 477.3,
+      "cvar_cost_jpy": 520.6,
+      "savings_pct": 29.6
     },
     "conservative": {
       "alpha": 0.7,
       "start_hours_from_now": 11.0,
-      "predicted_cost_jpy": 573.9,
-      "cvar_cost_jpy": 630.2,
-      "savings_pct": 15.7
+      "predicted_cost_jpy": 477.3,
+      "cvar_cost_jpy": 520.6,
+      "savings_pct": 29.6
     },
     "max_safety": {
       "alpha": 1.0,
       "start_hours_from_now": 11.0,
-      "predicted_cost_jpy": 573.9,
-      "cvar_cost_jpy": 630.2,
-      "savings_pct": 15.7
+      "predicted_cost_jpy": 477.3,
+      "cvar_cost_jpy": 520.6,
+      "savings_pct": 29.6
     }
   },
   "recommendation": "Use 'balanced' (α=0.3) for most workloads. Use 'aggressive' only if cost is the sole concern. Use 'conservative' for mission-critical jobs."
