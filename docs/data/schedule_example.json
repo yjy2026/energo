@@ -7,51 +7,51 @@
     "priority": "NORMAL"
   },
   "optimal_schedule": {
-    "start_slot": 45,
-    "end_slot": 52,
-    "start_hours_from_now": 22.5,
+    "start_slot": 48,
+    "end_slot": 55,
+    "start_hours_from_now": 24.0,
     "slot_prices": [
       {
-        "slot": 45,
-        "price": 16.76
-      },
-      {
-        "slot": 46,
-        "price": 16.67
-      },
-      {
-        "slot": 47,
-        "price": 16.2
-      },
-      {
         "slot": 48,
-        "price": 15.61
+        "price": 16.37
       },
       {
         "slot": 49,
-        "price": 14.71
+        "price": 16.94
       },
       {
         "slot": 50,
-        "price": 15.54
+        "price": 16.03
       },
       {
         "slot": 51,
-        "price": 15.59
+        "price": 16.07
       },
       {
         "slot": 52,
-        "price": 16.7
+        "price": 14.83
+      },
+      {
+        "slot": 53,
+        "price": 16.04
+      },
+      {
+        "slot": 54,
+        "price": 16.22
+      },
+      {
+        "slot": 55,
+        "price": 16.5
       }
     ]
   },
   "cost_analysis": {
-    "predicted_cost_jpy": 638.9,
-    "baseline_cost_jpy": 681.9,
-    "savings_jpy": 43.0,
-    "savings_pct": 6.3,
-    "cvar_cost_jpy": 702.1,
-    "risk_adjusted_cost_jpy": 657.8
+    "predicted_cost_jpy": 645.0,
+    "baseline_cost_jpy": 653.9,
+    "savings_jpy": 9.0,
+    "savings_pct": 1.4,
+    "cvar_cost_jpy": 698.3,
+    "risk_adjusted_cost_jpy": 660.9
   },
-  "recommendation": "Run 'A100 GPU Training (x4)' starting in 22.5 hours to save ¥43 (6%) vs running now."
+  "recommendation": "Run 'A100 GPU Training (x4)' starting in 24.0 hours to save ¥9 (1%) vs running now."
 }
