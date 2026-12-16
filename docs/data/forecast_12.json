@@ -4,205 +4,205 @@
   "slot_duration_minutes": 30,
   "currency": "JPY/kWh",
   "summary": {
-    "avg_price": 16.48,
-    "min_price": 11.38,
-    "max_price": 18.64,
-    "avg_uncertainty": 2.05,
-    "cheapest_hour_offset": 11.5,
-    "most_expensive_hour_offset": 7.0
+    "avg_price": 16.46,
+    "min_price": 12.18,
+    "max_price": 20.83,
+    "avg_uncertainty": 2.13,
+    "cheapest_hour_offset": 2.0,
+    "most_expensive_hour_offset": 9.5
   },
   "slots": [
     {
       "slot": 0,
       "hour_offset": 0.0,
-      "price_mean": 15.9,
-      "price_std": 1.89,
-      "ci_90_lower": 12.79,
-      "ci_90_upper": 19.0
+      "price_mean": 15.67,
+      "price_std": 1.94,
+      "ci_90_lower": 12.48,
+      "ci_90_upper": 18.86
     },
     {
       "slot": 1,
       "hour_offset": 0.5,
-      "price_mean": 15.2,
-      "price_std": 1.76,
-      "ci_90_lower": 12.3,
-      "ci_90_upper": 18.09
+      "price_mean": 16.4,
+      "price_std": 2.07,
+      "ci_90_lower": 13.0,
+      "ci_90_upper": 19.81
     },
     {
       "slot": 2,
       "hour_offset": 1.0,
-      "price_mean": 16.77,
-      "price_std": 2.07,
-      "ci_90_lower": 13.37,
-      "ci_90_upper": 20.17
+      "price_mean": 14.09,
+      "price_std": 1.67,
+      "ci_90_lower": 11.35,
+      "ci_90_upper": 16.84
     },
     {
       "slot": 3,
       "hour_offset": 1.5,
-      "price_mean": 16.77,
-      "price_std": 2.06,
-      "ci_90_lower": 13.37,
-      "ci_90_upper": 20.16
+      "price_mean": 12.67,
+      "price_std": 1.47,
+      "ci_90_lower": 10.26,
+      "ci_90_upper": 15.08
     },
     {
       "slot": 4,
       "hour_offset": 2.0,
-      "price_mean": 16.91,
-      "price_std": 2.08,
-      "ci_90_lower": 13.49,
-      "ci_90_upper": 20.33
+      "price_mean": 12.18,
+      "price_std": 1.41,
+      "ci_90_lower": 9.87,
+      "ci_90_upper": 14.5
     },
     {
       "slot": 5,
       "hour_offset": 2.5,
-      "price_mean": 17.21,
-      "price_std": 2.15,
-      "ci_90_lower": 13.68,
-      "ci_90_upper": 20.74
+      "price_mean": 12.27,
+      "price_std": 1.43,
+      "ci_90_lower": 9.91,
+      "ci_90_upper": 14.63
     },
     {
       "slot": 6,
       "hour_offset": 3.0,
-      "price_mean": 17.98,
-      "price_std": 2.3,
-      "ci_90_lower": 14.2,
-      "ci_90_upper": 21.75
+      "price_mean": 12.44,
+      "price_std": 1.46,
+      "ci_90_lower": 10.04,
+      "ci_90_upper": 14.85
     },
     {
       "slot": 7,
       "hour_offset": 3.5,
-      "price_mean": 18.25,
-      "price_std": 2.36,
-      "ci_90_lower": 14.37,
-      "ci_90_upper": 22.13
+      "price_mean": 12.76,
+      "price_std": 1.52,
+      "ci_90_lower": 10.27,
+      "ci_90_upper": 15.25
     },
     {
       "slot": 8,
       "hour_offset": 4.0,
-      "price_mean": 18.38,
-      "price_std": 2.38,
-      "ci_90_lower": 14.47,
-      "ci_90_upper": 22.29
+      "price_mean": 13.02,
+      "price_std": 1.55,
+      "ci_90_lower": 10.46,
+      "ci_90_upper": 15.57
     },
     {
       "slot": 9,
       "hour_offset": 4.5,
-      "price_mean": 18.36,
-      "price_std": 2.38,
-      "ci_90_lower": 14.45,
-      "ci_90_upper": 22.28
+      "price_mean": 13.22,
+      "price_std": 1.59,
+      "ci_90_lower": 10.6,
+      "ci_90_upper": 15.83
     },
     {
       "slot": 10,
       "hour_offset": 5.0,
-      "price_mean": 18.03,
-      "price_std": 2.3,
-      "ci_90_lower": 14.24,
-      "ci_90_upper": 21.81
+      "price_mean": 13.68,
+      "price_std": 1.66,
+      "ci_90_lower": 10.96,
+      "ci_90_upper": 16.41
     },
     {
       "slot": 11,
       "hour_offset": 5.5,
-      "price_mean": 17.94,
-      "price_std": 2.29,
-      "ci_90_lower": 14.17,
-      "ci_90_upper": 21.71
+      "price_mean": 14.25,
+      "price_std": 1.75,
+      "ci_90_lower": 11.37,
+      "ci_90_upper": 17.13
     },
     {
       "slot": 12,
       "hour_offset": 6.0,
-      "price_mean": 18.5,
-      "price_std": 2.41,
-      "ci_90_lower": 14.53,
-      "ci_90_upper": 22.47
+      "price_mean": 15.57,
+      "price_std": 1.96,
+      "ci_90_lower": 12.34,
+      "ci_90_upper": 18.8
     },
     {
       "slot": 13,
       "hour_offset": 6.5,
-      "price_mean": 18.14,
-      "price_std": 2.34,
-      "ci_90_lower": 14.29,
-      "ci_90_upper": 21.99
+      "price_mean": 17.3,
+      "price_std": 2.27,
+      "ci_90_lower": 13.57,
+      "ci_90_upper": 21.03
     },
     {
       "slot": 14,
       "hour_offset": 7.0,
-      "price_mean": 18.64,
+      "price_mean": 18.36,
       "price_std": 2.45,
-      "ci_90_lower": 14.62,
-      "ci_90_upper": 22.67
+      "ci_90_lower": 14.33,
+      "ci_90_upper": 22.39
     },
     {
       "slot": 15,
       "hour_offset": 7.5,
-      "price_mean": 18.57,
-      "price_std": 2.44,
-      "ci_90_lower": 14.56,
-      "ci_90_upper": 22.59
+      "price_mean": 19.03,
+      "price_std": 2.58,
+      "ci_90_lower": 14.8,
+      "ci_90_upper": 23.27
     },
     {
       "slot": 16,
       "hour_offset": 8.0,
-      "price_mean": 17.61,
-      "price_std": 2.23,
-      "ci_90_lower": 13.95,
-      "ci_90_upper": 21.28
+      "price_mean": 19.46,
+      "price_std": 2.65,
+      "ci_90_lower": 15.1,
+      "ci_90_upper": 23.82
     },
     {
       "slot": 17,
       "hour_offset": 8.5,
-      "price_mean": 17.25,
-      "price_std": 2.16,
-      "ci_90_lower": 13.69,
-      "ci_90_upper": 20.81
+      "price_mean": 19.73,
+      "price_std": 2.7,
+      "ci_90_lower": 15.29,
+      "ci_90_upper": 24.18
     },
     {
       "slot": 18,
       "hour_offset": 9.0,
-      "price_mean": 16.5,
-      "price_std": 2.02,
-      "ci_90_lower": 13.18,
-      "ci_90_upper": 19.81
+      "price_mean": 20.28,
+      "price_std": 2.81,
+      "ci_90_lower": 15.66,
+      "ci_90_upper": 24.9
     },
     {
       "slot": 19,
       "hour_offset": 9.5,
-      "price_mean": 14.57,
-      "price_std": 1.67,
-      "ci_90_lower": 11.83,
-      "ci_90_upper": 17.31
+      "price_mean": 20.83,
+      "price_std": 2.91,
+      "ci_90_lower": 16.04,
+      "ci_90_upper": 25.62
     },
     {
       "slot": 20,
       "hour_offset": 10.0,
-      "price_mean": 13.27,
-      "price_std": 1.47,
-      "ci_90_lower": 10.86,
-      "ci_90_upper": 15.68
+      "price_mean": 20.81,
+      "price_std": 2.91,
+      "ci_90_lower": 16.03,
+      "ci_90_upper": 25.6
     },
     {
       "slot": 21,
       "hour_offset": 10.5,
-      "price_mean": 11.74,
-      "price_std": 1.26,
-      "ci_90_lower": 9.66,
-      "ci_90_upper": 13.82
+      "price_mean": 20.52,
+      "price_std": 2.85,
+      "ci_90_lower": 15.82,
+      "ci_90_upper": 25.21
     },
     {
       "slot": 22,
       "hour_offset": 11.0,
-      "price_mean": 11.73,
-      "price_std": 1.32,
-      "ci_90_lower": 9.56,
-      "ci_90_upper": 13.9
+      "price_mean": 20.33,
+      "price_std": 2.82,
+      "ci_90_lower": 15.69,
+      "ci_90_upper": 24.97
     },
     {
       "slot": 23,
       "hour_offset": 11.5,
-      "price_mean": 11.38,
-      "price_std": 1.32,
-      "ci_90_lower": 9.21,
-      "ci_90_upper": 13.56
+      "price_mean": 20.17,
+      "price_std": 2.79,
+      "ci_90_lower": 15.58,
+      "ci_90_upper": 24.76
     }
   ]
 }
