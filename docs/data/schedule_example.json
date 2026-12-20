@@ -13,45 +13,45 @@
     "slot_prices": [
       {
         "slot": 22,
-        "price": 16.04
+        "price": 14.19
       },
       {
         "slot": 23,
-        "price": 13.97
+        "price": 12.44
       },
       {
         "slot": 24,
-        "price": 12.7
+        "price": 11.83
       },
       {
         "slot": 25,
-        "price": 12.19
+        "price": 11.4
       },
       {
         "slot": 26,
-        "price": 11.97
+        "price": 11.49
       },
       {
         "slot": 27,
-        "price": 12.6
+        "price": 12.07
       },
       {
         "slot": 28,
-        "price": 13.65
+        "price": 12.6
       },
       {
         "slot": 29,
-        "price": 15.57
+        "price": 14.17
       }
     ]
   },
   "cost_analysis": {
-    "predicted_cost_jpy": 543.4,
-    "baseline_cost_jpy": 676.9,
-    "savings_jpy": 133.5,
-    "savings_pct": 19.7,
-    "cvar_cost_jpy": 598.4,
-    "risk_adjusted_cost_jpy": 559.9
+    "predicted_cost_jpy": 501.0,
+    "baseline_cost_jpy": 652.7,
+    "savings_jpy": 151.6,
+    "savings_pct": 23.2,
+    "cvar_cost_jpy": 548.5,
+    "risk_adjusted_cost_jpy": 515.3
   },
-  "recommendation": "Run 'A100 GPU Training (x4)' starting in 11.0 hours to save ¥134 (20%) vs running now."
+  "recommendation": "Run 'A100 GPU Training (x4)' starting in 11.0 hours to save ¥152 (23%) vs running now."
 }
